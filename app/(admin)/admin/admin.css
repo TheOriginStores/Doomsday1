@@ -1,0 +1,17 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;background:#040805;color:#f3f7f4;min-height:100vh;padding:24px}
+h1{font-size:22px;color:#9df28c;margin-bottom:4px}
+.sub{color:#9cb0a1;font-size:13px;margin-bottom:22px}
+.wrap{max-width:900px;margin:0 auto}
+.ord{border:1px solid rgba(157,242,140,.35);border-radius:10px;padding:16px;margin-bottom:14px;background:rgba(255,255,255,.03)}
+.top{display:flex;justify-content:space-between;gap:10px;align-items:center;font-weight:700;margin-bottom:6px}
+.badge{background:#9df28c;color:#04100a;border-radius:99px;padding:3px 12px;font-size:11px;font-weight:800}
+.meta{color:#9cb0a1;font-size:12px;line-height:1.6}
+.items{margin:8px 0;font-size:13px;color:#c9d6cc;line-height:1.5}
+.row{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
+select{background:rgba(255,255,255,.06);color:#f3f7f4;border:1px solid rgba(157,242,140,.35);border-radius:6px;padding:10px 12px;font:inherit;flex:1;min-width:180px}
+select option{color:#111}
+button{background:#9df28c;color:#04100a;border:0;border-radius:6px;padding:10px 20px;font:inherit;font-weight:800;cursor:pointer}
+button:hover{filter:brightness(1.08)}
+.empty{color:#9cb0a1;padding:40px 0;text-align:center}
+.ok{color:#9df28c;font-size:12px;align-self:center}

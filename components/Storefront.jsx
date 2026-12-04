@@ -1,0 +1,471 @@
+'use client';
+
+import { useEffect } from 'react';
+import initStore from '../lib/initStore';
+
+export default function Storefront() {
+  useEffect(() => initStore(), []);
+
+  return (
+    <>
+      <header className="site-header">
+        <div className="nav-inner">
+          <div />
+          <a href="#top" className="brand-logo-wrap" aria-label="the origin. stores">
+            <img src="/images/logo.png" alt="the origin. stores" className="brand-logo" />
+          </a>
+          <div className="nav-actions">
+            <div className="search-box">
+              <input type="text" id="searchInput" placeholder="What are you looking for?" autoComplete="off" />
+              <svg className="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <circle cx="11" cy="11" r="8" />
+                <path d="m21 21-4.3-4.3" />
+              </svg>
+            </div>
+            <button className="icon-btn" id="accountBtn" title="My Orders">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+                <circle cx="12" cy="7" r="4" />
+              </svg>
+            </button>
+            <button className="icon-btn" id="openWishlistBtn" title="Wishlist">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+              </svg>
+              <span className="badge-count hidden" id="wishBadge">0</span>
+            </button>
+            <button className="icon-btn" id="openCartBtn" title="Shopping Bag">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">
+                <circle cx="8" cy="21" r="1" />
+                <circle cx="19" cy="21" r="1" />
+                <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12" />
+              </svg>
+              <span className="badge-count hidden" id="cartBadge">0</span>
+            </button>
+          </div>
+        </div>
+        <div className="scroll-progress-track">
+          <div className="scroll-progress-bar" id="scrollProgress" />
+        </div>
+      </header>
+      <main id="top">
+        <section className="hero-section" aria-label="Doomsday Hero Banner">
+          <div className="hero-frame">
+            <img src="/images/hero-banner.jpg" alt="Doomsday is coming — Drop 1 now live" className="hero-img" />
+          </div>
+        </section>
+        <section className="models-section" id="models-grid">
+          <div className="container">
+            <div className="section-head">
+            <div style={{ width: '100%', textAlign: 'center' }}>
+  <h2 className="section-title">THE DOOMSDAY COLLECTIONS </h2>
+</div>
+            </div>
+            <p className="search-empty" id="searchEmpty" role="status" hidden>No products found.</p>
+            <div className="models-grid" id="productGrid">
+              <article className="product-card" data-id="f4-first-steps">
+                <div className="card-media">
+                  <img data-img="front" src="/images/front.jpg" alt="Fantastic 4: First Steps Oversized T-Shirt" />
+                  <div className="fit-tag">
+                    
+                    <br />
+                    
+                  </div>
+                  <div className="fabric-tag">
+                    100% Cotton
+                    <br />
+                    Premium Fabric
+                  </div>
+                  <button className="card-wish-btn" data-wish="f4-first-steps" aria-label="Wishlist Fantastic 4">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                      <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                    </svg>
+                  </button>
+                  <div className="card-hover-actions">
+                    <button className="mini-action-btn primary" data-quick-add="f4-first-steps">+ Bag</button>
+                  </div>
+                </div>
+                <div className="card-body">
+                  <div className="card-row-top">
+                    <div className="card-title">Fantastic 4: First Steps</div>
+                    <div className="spotlight-price">
+  <span className="original-price">₹ 1299</span>
+  <span className="selling-price">₹ 799</span>
+</div>
+                  </div>
+                  <div className="card-sub">
+                    <span>Oversized T-Shirts</span>
+                  </div>
+                </div>
+              </article>
+              <article className="product-card locked" aria-disabled="true" aria-label="Drop 2 — coming soon">
+                <div className="card-media has-native-badges">
+                  <img data-img="cs" src="/images/coming-soon.jpg" alt="Drop 2 coming soon" draggable="false" />
+                </div>
+                <div className="card-body">
+                  <div className="lock-row">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                      <rect x="3" y="11" width="18" height="11" rx="2" />
+                      <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                    </svg>
+                    <span>Drop 2</span>
+                  </div>
+                </div>
+              </article>
+              <article className="product-card locked" aria-disabled="true" aria-label="Drop 3 — coming soon">
+                <div className="card-media has-native-badges">
+                  <img data-img="cs" src="/images/coming-soon.jpg" alt="Drop 3 coming soon" draggable="false" />
+                </div>
+                <div className="card-body">
+                  <div className="lock-row">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                      <rect x="3" y="11" width="18" height="11" rx="2" />
+                      <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                    </svg>
+                    <span>Drop 3</span>
+                  </div>
+                </div>
+              </article>
+              <article className="product-card locked" aria-disabled="true" aria-label="Drop 4 — coming soon">
+                <div className="card-media has-native-badges">
+                  <img data-img="cs" src="/images/coming-soon.jpg" alt="Drop 4 coming soon" draggable="false" />
+                </div>
+                <div className="card-body">
+                  <div className="lock-row">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                      <rect x="3" y="11" width="18" height="11" rx="2" />
+                      <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                    </svg>
+                    <span>Drop 4</span>
+                  </div>
+                </div>
+              </article>
+              <article className="product-card locked" aria-disabled="true" aria-label="Drop 5 — coming soon">
+                <div className="card-media has-native-badges">
+                  <img data-img="cs" src="/images/coming-soon.jpg" alt="Drop 5 coming soon" draggable="false" />
+                </div>
+                <div className="card-body">
+                  <div className="lock-row">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                      <rect x="3" y="11" width="18" height="11" rx="2" />
+                      <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                    </svg>
+                    <span>Drop 5</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+        <section className="spotlight-section" id="spotlight-carousel">
+          <div className="container">
+            <div className="section-head">
+              <div>
+                <h2 className="section-title">Where The Design Began</h2>
+              </div>
+              <div className="carousel-controls">
+                <span className="slide-counter" id="slideCounter">01 / 05</span>
+                <button className="nav-circle-btn" id="prevSlideBtn" aria-label="Previous slide">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2">
+                    <path d="m15 18-6-6 6-6" />
+                  </svg>
+                </button>
+                <button className="nav-circle-btn" id="nextSlideBtn" aria-label="Next slide">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2">
+                    <path d="m9 18 6-6-6-6" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div className="carousel-viewport" id="carouselViewport">
+              <div className="carousel-track" id="carouselTrack">
+                <div className="spotlight-slide" data-product-id="f4-first-steps">
+                  <div className="spotlight-header">
+                    <div>
+                      <h3 className="spotlight-title">Fantastic 4: First Steps</h3>
+    <div className="spotlight-price">
+  <span className="original-price">₹ 1299</span>
+  <span className="selling-price">₹ 799</span>
+</div>
+
+                    </div>
+                    <button className="card-wish-btn" style={{ position: 'static' }} data-wish="f4-first-steps" aria-label="Wishlist">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                        <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                      </svg>
+                    </button>
+                  </div>
+                  <div className="spotlight-body">
+                    <div className="spotlight-photo">
+                      <img data-img="front" src="/images/front.jpg" alt="Fantastic 4: First Steps Model" />
+                      <div className="fabric-tag">
+                        100% Cotton
+                        <br />
+                        Premium Fabric
+                      </div>
+                    </div>
+                    <div className="spotlight-details">
+                      <div>
+                        <div className="origin-label">Where the Design Began</div>
+                        <div className="origin-artwork">
+  <img src="/images/DeckDesign1.png" alt="Where the design began" />
+</div>
+                         <p className="origin-copy">Four individuals, four extraordinary powers, and one family that changed the Marvel Universe forever. Inspired by Marvel's First Family, this oversized tee features the iconic Fantastic Four emblem with bold racing-style stripes and a relaxed silhouette. A subtle nod to the heroes who started it all. Wear it and let the multiverse do the talking.</p>
+                      </div>
+                    
+                      <div>
+                        <div className="size-row" data-size-group="f4-first-steps">
+                          <button className="size-btn">S</button>
+                          <button className="size-btn selected">M</button>
+                          <button className="size-btn">L</button>
+                          <button className="size-btn">XL</button>
+                          <button className="size-btn">XXL</button>
+                          <button className="size-btn">XXXL</button>
+                        </div>
+                        <div className="cta-stack">
+                          <button className="btn-add-cart" data-add-spotlight="f4-first-steps">Add to cart</button>
+                          <button className="btn-add-wish" data-wish="f4-first-steps">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                              <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                            </svg>
+                            <span>Add to wishlist</span>
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="spotlight-slide locked" aria-disabled="true">
+                  <div className="locked-wrap">
+                    <div className="lock-row">
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                        <rect x="3" y="11" width="18" height="11" rx="2" />
+                        <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                      </svg>
+                      <span>Drop 2</span>
+                    </div>
+                    <img data-img="cs" src="/images/coming-soon.jpg" alt="Drop 2 coming soon" draggable="false" />
+                  </div>
+                </div>
+                <div className="spotlight-slide locked" aria-disabled="true">
+                  <div className="locked-wrap">
+                    <div className="lock-row">
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                        <rect x="3" y="11" width="18" height="11" rx="2" />
+                        <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                      </svg>
+                      <span>Drop 3</span>
+                    </div>
+                    <img data-img="cs" src="/images/coming-soon.jpg" alt="Drop 3 coming soon" draggable="false" />
+                  </div>
+                </div>
+                <div className="spotlight-slide locked" aria-disabled="true">
+                  <div className="locked-wrap">
+                    <div className="lock-row">
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                        <rect x="3" y="11" width="18" height="11" rx="2" />
+                        <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                      </svg>
+                      <span>Drop 4</span>
+                    </div>
+                    <img data-img="cs" src="/images/coming-soon.jpg" alt="Drop 4 coming soon" draggable="false" />
+                  </div>
+                </div>
+                <div className="spotlight-slide locked" aria-disabled="true">
+                  <div className="locked-wrap">
+                    <div className="lock-row">
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                        <rect x="3" y="11" width="18" height="11" rx="2" />
+                        <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                      </svg>
+                      <span>Drop 5</span>
+                    </div>
+                    <img data-img="cs" src="/images/coming-soon.jpg" alt="Drop 5 coming soon" draggable="false" />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div className="carousel-dots" id="carouselDots">
+              <button className="dot-btn active" data-dot="0" aria-label="Slide 1" />
+              <button className="dot-btn" data-dot="1" aria-label="Slide 2" />
+              <button className="dot-btn" data-dot="2" aria-label="Slide 3" />
+              <button className="dot-btn" data-dot="3" aria-label="Slide 4" />
+              <button className="dot-btn" data-dot="4" aria-label="Slide 5" />
+            </div>
+          </div>
+        </section>
+        <section className="lookbook-section" id="editorial-lookbook" aria-label="Editorial Lookbook">
+          <div className="container" style={{ marginBottom: '18px' }}>
+            <div className="section-head" style={{ marginBottom: '0' }}>
+              <div>
+                <h2 className="section-title">Broader T-Shirt Showcase</h2>
+              </div>
+            </div>
+          </div>
+          <div className="lookbook-grid">
+            <div className="lookbook-panel">
+              <img data-img="side" src="/images/side.jpg" alt="Fantastic 4: First Steps lookbook" />
+              <div className="lookbook-label">
+                <strong>Fantastic 4: First Steps</strong>
+                <span>Tap + on tee to quick-shop</span>
+              </div>
+              <button className="hotspot-btn" style={{ left: '40%', top: '60%' }} data-hotspot="pop-f4" aria-label="Shop Fantastic 4 Tee">+</button>
+              <div className="hotspot-popover" id="pop-f4">
+                <div className="pop-head">
+                  <img data-img="front" src="/images/front.jpg" alt="" className="pop-thumb" />
+                  <div>
+                    <div className="pop-title">Fantastic 4: First Steps</div>
+                    <div className="pop-price">₹ 1,299 · Oversized Tee</div>
+                  </div>
+                </div>
+                <div className="pop-actions">
+                  <button className="pop-btn" data-quick-add="f4-first-steps">Add to Bag</button>
+                  <button className="pop-close" data-close-pop="">Close</button>
+                </div>
+              </div>
+            </div>
+            <div className="lookbook-panel locked" aria-disabled="true" aria-label="Drop 2 — coming soon">
+              <img data-img="cs" src="/images/coming-soon.jpg" alt="Drop 2 coming soon" draggable="false" />
+            </div>
+            <div className="lookbook-panel locked" aria-disabled="true" aria-label="Drop 3 — coming soon">
+              <img data-img="cs" src="/images/coming-soon.jpg" alt="Drop 3 coming soon" draggable="false" />
+            </div>
+            <div className="lookbook-panel locked" aria-disabled="true" aria-label="Drop 4 — coming soon">
+              <img data-img="cs" src="/images/coming-soon.jpg" alt="Drop 4 coming soon" draggable="false" />
+            </div>
+            <div className="lookbook-panel locked" aria-disabled="true" aria-label="Drop 5 — coming soon">
+              <img data-img="cs" src="/images/coming-soon.jpg" alt="Drop 5 coming soon" draggable="false" />
+            </div>
+          </div>
+        </section>
+      </main>
+    <footer className="site-footer">
+  <div className="footer-inner">
+    <div className="footer-brand">
+      <img src="/images/logo.png" alt="the origin. stores" />
+      <div className="footer-meta">
+        <strong>the origin. stores</strong>
+        {" — Doomsday Collection"}
+        <br />
+        100% Cotton Premium Fabric Machine Wash Country of Origin: India (and proud)
+      </div>
+    </div>
+    <div className="footer-meta" style={{ marginLeft: 'auto', textAlign: 'right' }}>
+      <strong>For any inquiries or assistance, contact us:</strong>
+      <br />
+      <a href="tel:+918550851330" style={{ color: 'inherit' }}>8550851330</a>
+      {' | '}
+      <a href="mailto:info@theoriginstores.com" style={{ color: 'inherit' }}>info@theoriginstores.com</a>
+    </div>
+  </div>
+</footer>
+      {/* CART / WISHLIST DRAWER */}
+      <div className="drawer-backdrop" id="drawerBackdrop" />
+      <aside className="drawer" id="drawerPanel" aria-label="Bag & Wishlist Drawer">
+        <div className="drawer-head">
+          <h3 id="drawerTitle">Your Bag</h3>
+          <button id="closeDrawerBtn" style={{ fontSize: '20px', color: '#9cb0a1' }}>✕</button>
+        </div>
+        <div className="drawer-body" id="drawerBody" />
+        <div className="drawer-foot" id="drawerFoot">
+          <div className="total-row">
+            <span>Subtotal</span>
+            <span id="drawerTotal">₹ 0</span>
+          </div>
+          <button className="btn-add-cart" id="checkoutBtn">Proceed to Review Checkout</button>
+        </div>
+      </aside>
+      <div className="toast" id="toast" />
+      <div className="pdp" id="pdp">
+        <div className="pdp-top">
+          <button id="pdpClose" aria-label="Back">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M19 12H5" />
+              <path d="M12 19l-7-7 7-7" />
+            </svg>
+            Back
+          </button>
+          <img id="pdpLogo" alt="the origin. stores" src="/images/logo-red.png" />
+          <div className="ia">
+            <button id="pdpWishBtn" aria-label="Wishlist">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+              </svg>
+            </button>
+            <button id="pdpBagBtn" aria-label="Bag">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+                <path d="M3 6h18" />
+                <path d="M16 10a4 4 0 0 1-8 0" />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div className="pdp-inner" id="pdpBody" />
+      </div>
+      <div id="pdpFade" />
+      <div className="co-modal" id="coModal">
+        <div className="co-box" id="coBox">
+          <div className="co-head">
+            <h3>Checkout</h3>
+            <button className="co-close" id="coClose" type="button" aria-label="Close">×</button>
+          </div>
+          <div className="co-cols">
+            <form id="coForm" className="co-form">
+              <h4>Delivery details</h4>
+              <div className="co-grid">
+                <div className="co-field">
+                  <label htmlFor="coName">Full name</label>
+                  <input id="coName" required autoComplete="name" />
+                </div>
+                <div className="co-field">
+                  <label htmlFor="coPhone">WhatsApp number</label>
+                  <input id="coPhone" required inputMode="tel" autoComplete="tel" placeholder="98765 43210" />
+                </div>
+              </div>
+              <div className="co-grid">
+                <div className="co-field">
+                  <label htmlFor="coEmail">Email</label>
+                  <input id="coEmail" type="email" required autoComplete="email" placeholder="you@example.com" />
+                </div>
+                <div className="co-field">
+                  <label htmlFor="coPin">Pincode</label>
+                  <input id="coPin" required inputMode="numeric" maxLength={6} autoComplete="postal-code" placeholder="560102" />
+                </div>
+              </div>
+              <div className="co-field">
+                <label htmlFor="coAddr">Delivery address</label>
+                <textarea id="coAddr" required autoComplete="street-address" placeholder="House / flat, street, area, city, state" />
+              </div>
+              <button type="submit" className="co-submit">Place order on WhatsApp</button>
+              <p className="co-note">
+                {"WhatsApp will open with your order details. Press "}
+                <b>Send</b>
+                {" there to confirm. We share payment details after verifying your order."}
+              </p>
+            </form>
+            <aside className="co-sum">
+              <h4>Order summary</h4>
+              <div id="coOrder" />
+            </aside>
+          </div>
+          <div className="co-success" id="coSuccess">
+            <div className="co-tick">✓</div>
+            <h3>Order placed</h3>
+            <p>
+              {"Your order "}
+              <b id="coOid" />
+              {" is ready. WhatsApp should now be open with the details. Press "}
+              <b>Send</b>
+              {" to confirm it, then track it under My Orders."}
+            </p>
+            <div className="co-actions">
+              <button className="p" id="coViewOrders" type="button">View my orders</button>
+              <button className="s" id="coContinue" type="button">Continue shopping</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </>
+  );
+}

@@ -315,7 +315,7 @@ export default function Storefront() {
                   <img data-img="front" src="/images/front.jpg" alt="" className="pop-thumb" />
                   <div>
                     <div className="pop-title">Fantastic 4: First Steps</div>
-                    <div className="pop-price">₹ 1,299 · Oversized Tee</div>
+                    <div className="pop-price">₹ 799 · Oversized Tee</div>
                   </div>
                 </div>
                 <div className="pop-actions">

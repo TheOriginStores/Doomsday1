@@ -1452,3 +1452,7 @@ img { display: block; max-width: 100%; }
 @media (prefers-reduced-motion: reduce) {
   .pdp .pdp-checkout { animation: none; }
 }
+@media (max-width: 720px) {
+  .hero-frame picture { display: block; width: 100%; }
+  .hero-img { width: 100%; height: auto; object-fit: contain; }
+}

@@ -49,9 +49,12 @@ export default function Storefront() {
         </div>
       </header>
       <main id="top">
-        <section className="hero-section" aria-label="Doomsday Hero Banner">
+                <section className="hero-section" aria-label="Doomsday Hero Banner">
           <div className="hero-frame">
-            <img src="/images/hero-banner.jpg" alt="Doomsday is coming — Drop 1 now live" className="hero-img" />
+            <picture>
+              <source media="(max-width: 720px)" srcSet="/images/hero-banner-mobile.png" />
+              <img src="/images/hero-banner.png" alt="Doomsday is coming — Drop 1 now live" className="hero-img" />
+            </picture>
           </div>
         </section>
         <section className="models-section" id="models-grid">
@@ -98,17 +101,63 @@ export default function Storefront() {
                   </div>
                 </div>
               </article>
-              <article className="product-card locked" aria-disabled="true" aria-label="Drop 2 — coming soon">
-                <div className="card-media has-native-badges">
-                  <img data-img="cs" src="/images/coming-soon.jpg" alt="Drop 2 coming soon" draggable="false" />
+              <article className="product-card" data-id="xmen-tee">
+                <div className="card-media">
+                  <img src="/images/xmen-tee-front.jpg" alt="X-Men Cyclops Oversized T-Shirt" />
+                  <div className="fabric-tag">
+                    100% Cotton
+                    <br />
+                    Premium Fabric
+                  </div>
+                  <button className="card-wish-btn" data-wish="xmen-tee" aria-label="Wishlist X-Men: Cyclops Oversized Tee">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                      <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                    </svg>
+                  </button>
+                  <div className="card-hover-actions">
+                    <button className="mini-action-btn primary" data-quick-add="xmen-tee">+ Bag</button>
+                  </div>
                 </div>
                 <div className="card-body">
-                  <div className="lock-row">
-                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
-                      <rect x="3" y="11" width="18" height="11" rx="2" />
-                      <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                  <div className="card-row-top">
+                    <div className="card-title">X-Men: Cyclops Oversized Tee</div>
+                    <div className="spotlight-price">
+                      <span className="original-price">₹ 1299</span>
+                      <span className="selling-price">₹ 799</span>
+                    </div>
+                  </div>
+                  <div className="card-sub">
+                    <span>Oversized T-Shirts</span>
+                  </div>
+                </div>
+              </article>
+              <article className="product-card" data-id="xmen-jacket">
+                <div className="card-media">
+                  <img src="/images/xmen-jacket-chest.png" alt="X-Men Cyclops Quarter-Zip Jacket" />
+                  <div className="fabric-tag">
+                    Premium
+                    <br />
+                    Fleece
+                  </div>
+                  <button className="card-wish-btn" data-wish="xmen-jacket" aria-label="Wishlist X-Men: Cyclops Quarter-Zip Jacket">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                      <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
                     </svg>
-                    <span>Drop 2</span>
+                  </button>
+                  <div className="card-hover-actions">
+                    <button className="mini-action-btn primary" data-quick-add="xmen-jacket">+ Bag</button>
+                  </div>
+                </div>
+                <div className="card-body">
+                  <div className="card-row-top">
+                    <div className="card-title">X-Men: Cyclops Quarter-Zip Jacket</div>
+                    <div className="spotlight-price">
+                      <span className="original-price">₹ 1,499</span>
+                      <span className="selling-price">₹ 1,099</span>
+                    </div>
+                  </div>
+                  <div className="card-sub">
+                    <span>Quarter-Zip Jackets</span>
                   </div>
                 </div>
               </article>
@@ -164,7 +213,7 @@ export default function Storefront() {
                 <h2 className="section-title">Where The Design Began</h2>
               </div>
               <div className="carousel-controls">
-                <span className="slide-counter" id="slideCounter">01 / 05</span>
+                <span className="slide-counter" id="slideCounter">01 / 06</span>
                 <button className="nav-circle-btn" id="prevSlideBtn" aria-label="Previous slide">
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2">
                     <path d="m15 18-6-6 6-6" />
@@ -235,16 +284,102 @@ export default function Storefront() {
                     </div>
                   </div>
                 </div>
-                <div className="spotlight-slide locked" aria-disabled="true">
-                  <div className="locked-wrap">
-                    <div className="lock-row">
-                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
-                        <rect x="3" y="11" width="18" height="11" rx="2" />
-                        <path d="M7 11V7a5 5 0 0 1 10 0v4" />
-                      </svg>
-                      <span>Drop 2</span>
+                <div className="spotlight-slide" data-product-id="xmen-tee">
+                  <div className="spotlight-header">
+                    <div>
+                      <h3 className="spotlight-title">X-Men: Cyclops Oversized Tee</h3>
+                      <div className="spotlight-price">
+                        <span className="original-price">₹ 1299</span>
+                        <span className="selling-price">₹ 799</span>
+                      </div>
                     </div>
-                    <img data-img="cs" src="/images/coming-soon.jpg" alt="Drop 2 coming soon" draggable="false" />
+                    <button className="card-wish-btn" style={{ position: 'static' }} data-wish="xmen-tee" aria-label="Wishlist">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                      <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                    </svg>
+                    </button>
+                  </div>
+                  <div className="spotlight-body">
+                    <div className="spotlight-photo">
+                      <img src="/images/xmen-tee-front.jpg" alt="X-Men: Cyclops Oversized Tee" />
+                    </div>
+                    <div className="spotlight-details">
+                      <div>
+                        <div className="origin-label">Where the Design Began</div>
+                        <div className="origin-artwork">
+                          <img src="/images/xmen deck.jpg" alt="Where the design began" />
+                        </div>
+                        <p className="origin-copy">Inspired by the X-Men’s iconic navy-and-gold uniform, this oversized tee carries the signature X emblem and crossing harness stripes across a relaxed, drop-shoulder silhouette. Wear it and let the multiverse do the talking.</p>
+                      </div>
+                      <div>
+                        <div className="size-row" data-size-group="xmen-tee">
+                          <button className="size-btn">S</button>
+                          <button className="size-btn selected">M</button>
+                          <button className="size-btn">L</button>
+                          <button className="size-btn">XL</button>
+                          <button className="size-btn">XXL</button>
+                          <button className="size-btn">XXXL</button>
+                        </div>
+                        <div className="cta-stack">
+                          <button className="btn-add-cart" data-add-spotlight="xmen-tee">Add to cart</button>
+                          <button className="btn-add-wish" data-wish="xmen-tee">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                      <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                    </svg>
+                            <span>Add to wishlist</span>
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="spotlight-slide" data-product-id="xmen-jacket">
+                  <div className="spotlight-header">
+                    <div>
+                      <h3 className="spotlight-title">X-Men: Cyclops Quarter-Zip Jacket</h3>
+                      <div className="spotlight-price">
+                        <span className="original-price">₹ 1,499</span>
+                        <span className="selling-price">₹ 1,099</span>
+                      </div>
+                    </div>
+                    <button className="card-wish-btn" style={{ position: 'static' }} data-wish="xmen-jacket" aria-label="Wishlist">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                      <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                    </svg>
+                    </button>
+                  </div>
+                  <div className="spotlight-body">
+                    <div className="spotlight-photo">
+                      <img src="/images/xmen-jacket-front.png" alt="X-Men: Cyclops Quarter-Zip Jacket" />
+                    </div>
+                    <div className="spotlight-details">
+                      <div>
+                        <div className="origin-label">Where the Design Began</div>
+                        <div className="origin-artwork">
+                          <img src="/images/dec2xmen.jpg" alt="Where the design began" />
+                        </div>
+                        <p className="origin-copy">The same legendary uniform, built for colder days. A premium fleece quarter-zip with a ribbed collar, bold gold harness stripes and the X emblem front and centre.</p>
+                      </div>
+                      <div>
+                        <div className="size-row" data-size-group="xmen-jacket">
+                          <button className="size-btn">S</button>
+                          <button className="size-btn selected">M</button>
+                          <button className="size-btn">L</button>
+                          <button className="size-btn">XL</button>
+                          <button className="size-btn">XXL</button>
+                          <button className="size-btn">XXXL</button>
+                        </div>
+                        <div className="cta-stack">
+                          <button className="btn-add-cart" data-add-spotlight="xmen-jacket">Add to cart</button>
+                          <button className="btn-add-wish" data-wish="xmen-jacket">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                      <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                    </svg>
+                            <span>Add to wishlist</span>
+                          </button>
+                        </div>
+                      </div>
+                    </div>
                   </div>
                 </div>
                 <div className="spotlight-slide locked" aria-disabled="true">
@@ -291,6 +426,7 @@ export default function Storefront() {
               <button className="dot-btn" data-dot="2" aria-label="Slide 3" />
               <button className="dot-btn" data-dot="3" aria-label="Slide 4" />
               <button className="dot-btn" data-dot="4" aria-label="Slide 5" />
+              <button className="dot-btn" data-dot="5" aria-label="Slide 6" />
             </div>
           </div>
         </section>
@@ -324,8 +460,47 @@ export default function Storefront() {
                 </div>
               </div>
             </div>
-            <div className="lookbook-panel locked" aria-disabled="true" aria-label="Drop 2 — coming soon">
-              <img data-img="cs" src="/images/coming-soon.jpg" alt="Drop 2 coming soon" draggable="false" />
+            <div className="lookbook-panel">
+              <img src="/images/xmen-tee-side.jpg" alt="X-Men: Cyclops Oversized Tee lookbook" />
+              <div className="lookbook-label">
+                <strong>X-Men: Cyclops Oversized Tee</strong>
+                <span>Tap + on tee to quick-shop</span>
+              </div>
+              <button className="hotspot-btn" style={{ left: '40%', top: '60%' }} data-hotspot="pop-xt" aria-label="Shop X-Men: Cyclops Oversized Tee">+</button>
+              <div className="hotspot-popover" id="pop-xt">
+                <div className="pop-head">
+                  <img src="/images/xmen-tee-front.jpg" alt="" className="pop-thumb" />
+                  <div>
+                    <div className="pop-title">X-Men: Cyclops Oversized Tee</div>
+                    <div className="pop-price">₹ 799 · Tee</div>
+                  </div>
+                </div>
+                <div className="pop-actions">
+                  <button className="pop-btn" data-quick-add="xmen-tee">Add to Bag</button>
+                  <button className="pop-close" data-close-pop="">Close</button>
+                </div>
+              </div>
+            </div>
+            <div className="lookbook-panel">
+              <img src="/images/xmen-jacket-side.jpg" alt="X-Men: Cyclops Quarter-Zip Jacket lookbook" />
+              <div className="lookbook-label">
+                <strong>X-Men: Cyclops Quarter-Zip Jacket</strong>
+                <span>Tap + on jacket to quick-shop</span>
+              </div>
+              <button className="hotspot-btn" style={{ left: '42%', top: '57%' }} data-hotspot="pop-xj" aria-label="Shop X-Men: Cyclops Quarter-Zip Jacket">+</button>
+              <div className="hotspot-popover" id="pop-xj">
+                <div className="pop-head">
+                  <img src="/images/xmen-jacket-front.png" alt="" className="pop-thumb" />
+                  <div>
+                    <div className="pop-title">X-Men: Cyclops Quarter-Zip Jacket</div>
+                    <div className="pop-price">₹ 1,099 · Jacket</div>
+                  </div>
+                </div>
+                <div className="pop-actions">
+                  <button className="pop-btn" data-quick-add="xmen-jacket">Add to Bag</button>
+                  <button className="pop-close" data-close-pop="">Close</button>
+                </div>
+              </div>
             </div>
             <div className="lookbook-panel locked" aria-disabled="true" aria-label="Drop 3 — coming soon">
               <img data-img="cs" src="/images/coming-soon.jpg" alt="Drop 3 coming soon" draggable="false" />
@@ -387,10 +562,11 @@ export default function Storefront() {
           </button>
           <img id="pdpLogo" alt="the origin. stores" src="/images/logo-red.png" />
           <div className="ia">
-            <button id="pdpWishBtn" aria-label="Wishlist">
+                     <button id="pdpWishBtn" aria-label="Wishlist">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                 <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
               </svg>
+              <span className="pdp-badge hidden" id="pdpWishBadge">0</span>
             </button>
             <button id="pdpBagBtn" aria-label="Bag">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
@@ -398,6 +574,7 @@ export default function Storefront() {
                 <path d="M3 6h18" />
                 <path d="M16 10a4 4 0 0 1-8 0" />
               </svg>
+              <span className="pdp-badge hidden" id="pdpCartBadge">0</span>
             </button>
           </div>
         </div>

@@ -7,7 +7,6 @@ export const metadata = {
     'ORIGIN A Place Where Fashion Feels Like Art. Streetwear built the way art is made — considered, layered, made to last.',
   alternates: { canonical: '/' },
   robots: { index: true, follow: true },
-    verification: { google: 'google-site-verification: google152b12ab7baf2f8f.html' },
   openGraph: {
     title: 'The Origin Stores | Doomsday Collection',
     description: 'Oversized tees and quarter-zip jackets. Drop 1 and Drop 2 now live.',

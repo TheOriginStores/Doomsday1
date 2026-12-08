@@ -1,14 +1,27 @@
 import './globals.css';
 
 export const metadata = {
-  title: 'the origin stores — Doomsday Collection | Drop 1',
- icons: {
-  icon: [
-    { url: '/images/favicon.ico', sizes: 'any' },
-    { url: '/images/icon.png', type: 'image/png' },
-  ],
-  apple: '/images/apple-icon.png',
-},
+  metadataBase: new URL('https://www.theoriginstores.com'),
+  title: 'The Origin Stores | Doomsday Collection',
+  description:
+    'ORIGIN A Place Where Fashion Feels Like Art. Streetwear built the way art is made — considered, layered, made to last.',
+  alternates: { canonical: '/' },
+  robots: { index: true, follow: true },
+  openGraph: {
+    title: 'The Origin Stores | Doomsday Collection',
+    description: 'Oversized tees and quarter-zip jackets. Drop 1 and Drop 2 now live.',
+    url: '/',
+    siteName: 'The Origin Stores',
+    images: ['/images/hero-banner.jpg'],
+    type: 'website',
+  },
+  icons: {
+    icon: [
+      { url: '/images/favicon.ico', sizes: 'any' },
+      { url: '/images/icon.png', type: 'image/png' },
+    ],
+    apple: '/images/apple-icon.png',
+  },
 };
 
 export default function RootLayout({ children }) {

@@ -11,7 +11,7 @@ export const metadata = {
   robots: { index: true, follow: true },
   openGraph: {
     title: 'The Origin Stores | Doomsday Collection',
-    description: 'Oversized tees and quarter-zip jackets. Drop 1 and Drop 2 now live.',
+    description: 'Oversized tees, quarter-zip jackets and hoodies. Drops 1, 2 and 3 now live.',
     url: '/',
     siteName: 'The Origin Stores',
     images: ['/images/hero-banner.jpg'],

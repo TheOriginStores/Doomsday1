@@ -161,17 +161,34 @@ export default function Storefront() {
                   </div>
                 </div>
               </article>
-              <article className="product-card locked" aria-disabled="true" aria-label="Drop 3 — coming soon">
-                <div className="card-media has-native-badges">
-                  <img data-img="cs" src="/images/coming-soon.jpg" alt="Drop 3 coming soon" draggable="false" />
+              {/* DROP 3: Spider-Man hoodie (placeholder name / price: confirm before launch) */}
+              <article className="product-card" data-id="spidey-hoodie">
+                <div className="card-media">
+                  <img src="/images/spidey-hoodie-front.jpg" alt="Spider-Man: Torn Suit Hoodie" />
+                  <div className="fabric-tag">
+                    Premium
+                    <br />
+                    Fleece
+                  </div>
+                  <button className="card-wish-btn" data-wish="spidey-hoodie" aria-label="Wishlist Spider-Man: Torn Suit Hoodie">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                      <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                    </svg>
+                  </button>
+                  <div className="card-hover-actions">
+                    <button className="mini-action-btn primary" data-quick-add="spidey-hoodie">+ Bag</button>
+                  </div>
                 </div>
                 <div className="card-body">
-                  <div className="lock-row">
-                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
-                      <rect x="3" y="11" width="18" height="11" rx="2" />
-                      <path d="M7 11V7a5 5 0 0 1 10 0v4" />
-                    </svg>
-                    <span>Drop 3</span>
+                  <div className="card-row-top">
+                    <div className="card-title">Spider-Man: Torn Suit Hoodie</div>
+                    <div className="spotlight-price">
+                      <span className="original-price">₹ 1,799</span>
+                      <span className="selling-price">₹ 1,099</span>
+                    </div>
+                  </div>
+                  <div className="card-sub">
+                    <span>Hoodies</span>
                   </div>
                 </div>
               </article>
@@ -382,16 +399,59 @@ export default function Storefront() {
                     </div>
                   </div>
                 </div>
-                <div className="spotlight-slide locked" aria-disabled="true">
-                  <div className="locked-wrap">
-                    <div className="lock-row">
-                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
-                        <rect x="3" y="11" width="18" height="11" rx="2" />
-                        <path d="M7 11V7a5 5 0 0 1 10 0v4" />
-                      </svg>
-                      <span>Drop 3</span>
+                {/* DROP 3: Spider-Man hoodie slide (placeholder story / artwork: confirm before launch) */}
+                <div className="spotlight-slide" data-product-id="spidey-hoodie">
+                  <div className="spotlight-header">
+                    <div>
+                      <h3 className="spotlight-title">Spider-Man: Torn Suit Hoodie</h3>
+                      <div className="spotlight-price">
+                        <span className="original-price">₹ 1,799</span>
+                        <span className="selling-price">₹ 1,099</span>
+                      </div>
                     </div>
-                    <img data-img="cs" src="/images/coming-soon.jpg" alt="Drop 3 coming soon" draggable="false" />
+                    <button className="card-wish-btn" style={{ position: 'static' }} data-wish="spidey-hoodie" aria-label="Wishlist">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                        <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                      </svg>
+                    </button>
+                  </div>
+                  <div className="spotlight-body">
+                    <div className="spotlight-photo">
+                      <img src="/images/spidey-hoodie-front.jpg" alt="Spider-Man: Torn Suit Hoodie" />
+                      <div className="fabric-tag">
+                        Premium
+                        <br />
+                        Fleece
+                      </div>
+                    </div>
+                    <div className="spotlight-details">
+                      <div>
+                        <div className="origin-label">Where the Design Began</div>
+                        <div className="origin-artwork">
+                          <img src="/images/spidermandec.jpg" alt="Where the design began" />
+                        </div>
+                        <p className="origin-copy">With great power comes great responsibility. This premium fleece hoodie rips open to reveal the suit underneath: a web-lined red chest, the black spider emblem and a woven sleeve patch carrying Uncle Ben's words. Wear it and let the multiverse do the talking.</p>
+                      </div>
+                      <div>
+                        <div className="size-row" data-size-group="spidey-hoodie">
+                          <button className="size-btn">S</button>
+                          <button className="size-btn selected">M</button>
+                          <button className="size-btn">L</button>
+                          <button className="size-btn">XL</button>
+                          <button className="size-btn">XXL</button>
+                          <button className="size-btn">XXXL</button>
+                        </div>
+                        <div className="cta-stack">
+                          <button className="btn-add-cart" data-add-spotlight="spidey-hoodie">Add to cart</button>
+                          <button className="btn-add-wish" data-wish="spidey-hoodie">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                              <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                            </svg>
+                            <span>Add to wishlist</span>
+                          </button>
+                        </div>
+                      </div>
+                    </div>
                   </div>
                 </div>
                 <div className="spotlight-slide locked" aria-disabled="true">
@@ -443,7 +503,7 @@ export default function Storefront() {
               <img data-img="side" src="/images/side.jpg" alt="Fantastic 4: First Steps lookbook" />
               <div className="lookbook-label">
                 <strong>Fantastic 4: First Steps</strong>
-                <span>Tap + on tee to quick-shop</span>
+                
               </div>
               <button className="hotspot-btn" style={{ left: '40%', top: '60%' }} data-hotspot="pop-f4" aria-label="Shop Fantastic 4 Tee">+</button>
               <div className="hotspot-popover" id="pop-f4">
@@ -464,7 +524,7 @@ export default function Storefront() {
               <img src="/images/xmen-tee-side.jpg" alt="X-Men: Cyclops Oversized Tee lookbook" />
               <div className="lookbook-label">
                 <strong>X-Men: Cyclops Oversized Tee</strong>
-                <span>Tap + on tee to quick-shop</span>
+               
               </div>
               <button className="hotspot-btn" style={{ left: '40%', top: '60%' }} data-hotspot="pop-xt" aria-label="Shop X-Men: Cyclops Oversized Tee">+</button>
               <div className="hotspot-popover" id="pop-xt">
@@ -485,7 +545,7 @@ export default function Storefront() {
               <img src="/images/xmen-jacket-side.jpg" alt="X-Men: Cyclops Quarter-Zip Jacket lookbook" />
               <div className="lookbook-label">
                 <strong>X-Men: Cyclops Quarter-Zip Jacket</strong>
-                <span>Tap + on jacket to quick-shop</span>
+                
               </div>
               <button className="hotspot-btn" style={{ left: '42%', top: '57%' }} data-hotspot="pop-xj" aria-label="Shop X-Men: Cyclops Quarter-Zip Jacket">+</button>
               <div className="hotspot-popover" id="pop-xj">
@@ -502,8 +562,27 @@ export default function Storefront() {
                 </div>
               </div>
             </div>
-            <div className="lookbook-panel locked" aria-disabled="true" aria-label="Drop 3 — coming soon">
-              <img data-img="cs" src="/images/coming-soon.jpg" alt="Drop 3 coming soon" draggable="false" />
+            {/* DROP 3: Spider-Man hoodie showcase panel */}
+            <div className="lookbook-panel">
+              <img src="/images/spidey-hoodie-side.jpg" alt="Spider-Man: Torn Suit Hoodie lookbook" />
+              <div className="lookbook-label">
+                <strong>Spider-Man: Torn Suit Hoodie</strong>
+               
+              </div>
+            <button className="hotspot-btn" style={{ left: '34%', top: '68%' }} data-hotspot="pop-sh" aria-label="Shop Spider-Man: Torn Suit Hoodie">+</button>
+              <div className="hotspot-popover" id="pop-sh">
+                <div className="pop-head">
+                  <img src="/images/spidey-hoodie-front.jpg" alt="" className="pop-thumb" />
+                  <div>
+                    <div className="pop-title">Spider-Man: Torn Suit Hoodie</div>
+                    <div className="pop-price">₹ 1,099 · Hoodie</div>
+                  </div>
+                </div>
+                <div className="pop-actions">
+                  <button className="pop-btn" data-quick-add="spidey-hoodie">Add to Bag</button>
+                  <button className="pop-close" data-close-pop="">Close</button>
+                </div>
+              </div>
             </div>
             <div className="lookbook-panel locked" aria-disabled="true" aria-label="Drop 4 — coming soon">
               <img data-img="cs" src="/images/coming-soon.jpg" alt="Drop 4 coming soon" draggable="false" />

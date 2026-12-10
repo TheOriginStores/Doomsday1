@@ -1,4 +1,6 @@
 import './globals.css';
+import { Analytics } from '@vercel/analytics/next';
+import { GoogleAnalytics } from '@next/third-parties/google';
 
 export const metadata = {
   metadataBase: new URL('https://www.theoriginstores.com'),
@@ -17,6 +19,7 @@ export const metadata = {
   },
   icons: {
     icon: [
+      { url: '/images/icon-192.png', sizes: '192x192', type: 'image/png' },
       { url: '/images/favicon.ico', sizes: 'any' },
       { url: '/images/icon.png', type: 'image/png' },
     ],
@@ -35,7 +38,11 @@ export default function RootLayout({ children }) {
           rel="stylesheet"
         />
       </head>
-      <body suppressHydrationWarning>{children}</body>
+      <body suppressHydrationWarning>
+        {children}
+        <Analytics />
+        <GoogleAnalytics gaId="G-XXXXXXXXXX" />
+      </body>
     </html>
   );
 }

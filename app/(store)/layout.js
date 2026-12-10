@@ -1,6 +1,6 @@
 import './globals.css';
 import { Analytics } from '@vercel/analytics/next';
-import { GoogleAnalytics } from '@next/third-parties/google';
+import { GoogleTagManager } from '@next/third-parties/google';
 
 export const metadata = {
   metadataBase: new URL('https://www.theoriginstores.com'),
@@ -41,7 +41,7 @@ export default function RootLayout({ children }) {
       <body suppressHydrationWarning>
         {children}
         <Analytics />
-        <GoogleAnalytics gaId="G-ABC123XYZ" />
+        <GoogleTagManager gtmId="GTM-T5WCCMW9" />
       </body>
     </html>
   );

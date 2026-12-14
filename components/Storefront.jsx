@@ -49,7 +49,7 @@ export default function Storefront() {
         </div>
       </header>
       <main id="top">
-                <section className="hero-section" aria-label="Doomsday Hero Banner">
+        <section className="hero-section" aria-label="Doomsday Hero Banner">
           <div className="hero-frame">
             <picture>
               <source media="(max-width: 720px)" srcSet="/images/hero-banner-mobile.png" />
@@ -192,17 +192,34 @@ export default function Storefront() {
                   </div>
                 </div>
               </article>
-              <article className="product-card locked" aria-disabled="true" aria-label="Drop 4 — coming soon">
-                <div className="card-media has-native-badges">
-                  <img data-img="cs" src="/images/coming-soon.jpg" alt="Drop 4 coming soon" draggable="false" />
+              {/* DROP 4: Loki oversized tee (placeholder price: confirm before launch) */}
+              <article className="product-card" data-id="loki-tee">
+                <div className="card-media">
+                  <img src="/images/loki-tee-front.jpg" alt="Loki: God of Mischief Oversized T-Shirt" />
+                  <div className="fabric-tag">
+                    100% Cotton
+                    <br />
+                    Premium Fabric
+                  </div>
+                  <button className="card-wish-btn" data-wish="loki-tee" aria-label="Wishlist Loki: God of Mischief Oversized Tee">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                      <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                    </svg>
+                  </button>
+                  <div className="card-hover-actions">
+                    <button className="mini-action-btn primary" data-quick-add="loki-tee">+ Bag</button>
+                  </div>
                 </div>
                 <div className="card-body">
-                  <div className="lock-row">
-                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
-                      <rect x="3" y="11" width="18" height="11" rx="2" />
-                      <path d="M7 11V7a5 5 0 0 1 10 0v4" />
-                    </svg>
-                    <span>Drop 4</span>
+                  <div className="card-row-top">
+                    <div className="card-title">Loki: God of Mischief Oversized Tee</div>
+                    <div className="spotlight-price">
+                      <span className="original-price">₹ 1299</span>
+                      <span className="selling-price">₹ 799</span>
+                    </div>
+                  </div>
+                  <div className="card-sub">
+                    <span>Oversized T-Shirts</span>
                   </div>
                 </div>
               </article>
@@ -454,16 +471,59 @@ export default function Storefront() {
                     </div>
                   </div>
                 </div>
-                <div className="spotlight-slide locked" aria-disabled="true">
-                  <div className="locked-wrap">
-                    <div className="lock-row">
-                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
-                        <rect x="3" y="11" width="18" height="11" rx="2" />
-                        <path d="M7 11V7a5 5 0 0 1 10 0v4" />
-                      </svg>
-                      <span>Drop 4</span>
+                {/* DROP 4: Loki oversized tee slide (placeholder story / artwork: confirm before launch) */}
+                <div className="spotlight-slide" data-product-id="loki-tee">
+                  <div className="spotlight-header">
+                    <div>
+                      <h3 className="spotlight-title">Loki: God of Mischief Oversized Tee</h3>
+                      <div className="spotlight-price">
+                        <span className="original-price">₹ 1299</span>
+                        <span className="selling-price">₹ 799</span>
+                      </div>
                     </div>
-                    <img data-img="cs" src="/images/coming-soon.jpg" alt="Drop 4 coming soon" draggable="false" />
+                    <button className="card-wish-btn" style={{ position: 'static' }} data-wish="loki-tee" aria-label="Wishlist">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                        <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                      </svg>
+                    </button>
+                  </div>
+                  <div className="spotlight-body">
+                    <div className="spotlight-photo">
+                      <img src="/images/loki-tee-front.jpg" alt="Loki: God of Mischief Oversized Tee" />
+                      <div className="fabric-tag">
+                        100% Cotton
+                        <br />
+                        Premium Fabric
+                      </div>
+                    </div>
+                    <div className="spotlight-details">
+                      <div>
+                        <div className="origin-label">Where the Design Began</div>
+                        <div className="origin-artwork">
+                          <img src="/images/lokidec.jpg" alt="Where the design began" />
+                        </div>
+                        <p className="origin-copy">Glorious purpose, glorious mischief. Inspired by the God of Mischief himself, this oversized tee sends shimmering emerald threads streaming from the sleeves across the chest, with the LOKI wordmark and his golden horns at the centre. A relaxed drop-shoulder fit for anyone who knows the best plans are the ones nobody sees coming. Wear it and let the multiverse do the talking.</p>
+                      </div>
+                      <div>
+                        <div className="size-row" data-size-group="loki-tee">
+                          <button className="size-btn">S</button>
+                          <button className="size-btn selected">M</button>
+                          <button className="size-btn">L</button>
+                          <button className="size-btn">XL</button>
+                          <button className="size-btn">XXL</button>
+                          <button className="size-btn">XXXL</button>
+                        </div>
+                        <div className="cta-stack">
+                          <button className="btn-add-cart" data-add-spotlight="loki-tee">Add to cart</button>
+                          <button className="btn-add-wish" data-wish="loki-tee">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                              <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                            </svg>
+                            <span>Add to wishlist</span>
+                          </button>
+                        </div>
+                      </div>
+                    </div>
                   </div>
                 </div>
                 <div className="spotlight-slide locked" aria-disabled="true">
@@ -584,8 +644,27 @@ export default function Storefront() {
                 </div>
               </div>
             </div>
-            <div className="lookbook-panel locked" aria-disabled="true" aria-label="Drop 4 — coming soon">
-              <img data-img="cs" src="/images/coming-soon.jpg" alt="Drop 4 coming soon" draggable="false" />
+            {/* DROP 4: Loki oversized tee showcase panel */}
+            <div className="lookbook-panel">
+              <img src="/images/loki-tee-side.jpg" alt="Loki: God of Mischief Oversized Tee lookbook" />
+              <div className="lookbook-label">
+                <strong>Loki: God of Mischief Oversized Tee</strong>
+               
+              </div>
+              <button className="hotspot-btn" style={{ left: '58%', top: '66%' }} data-hotspot="pop-lk" aria-label="Shop Loki: God of Mischief Oversized Tee">+</button>
+              <div className="hotspot-popover" id="pop-lk">
+                <div className="pop-head">
+                  <img src="/images/loki-tee-front.jpg" alt="" className="pop-thumb" />
+                  <div>
+                    <div className="pop-title">Loki: God of Mischief Oversized Tee</div>
+                    <div className="pop-price">₹ 799 · Oversized Tee</div>
+                  </div>
+                </div>
+                <div className="pop-actions">
+                  <button className="pop-btn" data-quick-add="loki-tee">Add to Bag</button>
+                  <button className="pop-close" data-close-pop="">Close</button>
+                </div>
+              </div>
             </div>
             <div className="lookbook-panel locked" aria-disabled="true" aria-label="Drop 5 — coming soon">
               <img data-img="cs" src="/images/coming-soon.jpg" alt="Drop 5 coming soon" draggable="false" />
@@ -641,7 +720,7 @@ export default function Storefront() {
           </button>
           <img id="pdpLogo" alt="the origin. stores" src="/images/logo-red.png" />
           <div className="ia">
-                     <button id="pdpWishBtn" aria-label="Wishlist">
+            <button id="pdpWishBtn" aria-label="Wishlist">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                 <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
               </svg>

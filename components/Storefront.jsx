@@ -223,17 +223,34 @@ export default function Storefront() {
                   </div>
                 </div>
               </article>
-              <article className="product-card locked" aria-disabled="true" aria-label="Drop 5 — coming soon">
-                <div className="card-media has-native-badges">
-                  <img data-img="cs" src="/images/coming-soon.jpg" alt="Drop 5 coming soon" draggable="false" />
+              {/* DROP 5: Doctor Doom oversized tee (placeholder price: confirm before launch) */}
+              <article className="product-card" data-id="doom-tee">
+                <div className="card-media">
+                  <img src="/images/doom-tee-front.jpg" alt="Doctor Doom Oversized T-Shirt" />
+                  <div className="fabric-tag">
+                    100% Cotton
+                    <br />
+                    Premium Fabric
+                  </div>
+                  <button className="card-wish-btn" data-wish="doom-tee" aria-label="Wishlist Doctor Doom Oversized Tee">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                      <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                    </svg>
+                  </button>
+                  <div className="card-hover-actions">
+                    <button className="mini-action-btn primary" data-quick-add="doom-tee">+ Bag</button>
+                  </div>
                 </div>
                 <div className="card-body">
-                  <div className="lock-row">
-                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
-                      <rect x="3" y="11" width="18" height="11" rx="2" />
-                      <path d="M7 11V7a5 5 0 0 1 10 0v4" />
-                    </svg>
-                    <span>Drop 5</span>
+                  <div className="card-row-top">
+                    <div className="card-title">Doctor Doom Oversized Tee</div>
+                    <div className="spotlight-price">
+                      <span className="original-price">₹ 1299</span>
+                      <span className="selling-price">₹ 799</span>
+                    </div>
+                  </div>
+                  <div className="card-sub">
+                    <span>Oversized T-Shirts</span>
                   </div>
                 </div>
               </article>
@@ -526,16 +543,59 @@ export default function Storefront() {
                     </div>
                   </div>
                 </div>
-                <div className="spotlight-slide locked" aria-disabled="true">
-                  <div className="locked-wrap">
-                    <div className="lock-row">
-                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
-                        <rect x="3" y="11" width="18" height="11" rx="2" />
-                        <path d="M7 11V7a5 5 0 0 1 10 0v4" />
-                      </svg>
-                      <span>Drop 5</span>
+                {/* DROP 5: Doctor Doom slide (placeholder story / artwork: confirm before launch) */}
+                <div className="spotlight-slide" data-product-id="doom-tee">
+                  <div className="spotlight-header">
+                    <div>
+                      <h3 className="spotlight-title">Doctor Doom Oversized Tee</h3>
+                      <div className="spotlight-price">
+                        <span className="original-price">₹ 1299</span>
+                        <span className="selling-price">₹ 799</span>
+                      </div>
                     </div>
-                    <img data-img="cs" src="/images/coming-soon.jpg" alt="Drop 5 coming soon" draggable="false" />
+                    <button className="card-wish-btn" style={{ position: 'static' }} data-wish="doom-tee" aria-label="Wishlist">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                        <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                      </svg>
+                    </button>
+                  </div>
+                  <div className="spotlight-body">
+                    <div className="spotlight-photo">
+                      <img src="/images/doom-tee-front.jpg" alt="Doctor Doom Oversized Tee" />
+                      <div className="fabric-tag">
+                        100% Cotton
+                        <br />
+                        Premium Fabric
+                      </div>
+                    </div>
+                    <div className="spotlight-details">
+                      <div>
+                        <div className="origin-label">Where the Design Began</div>
+                        <div className="origin-artwork">
+                          <img src="/images/doomdec.jpeg" alt="Where the design began" />
+                        </div>
+                        <p className="origin-copy">Victor Von Doom rules Latveria with an iron fist and an iron mask. This oversized tee puts the Doctor Doom wordmark in toxic green over a sigil circle, with Doom and his armoured twin glaring out of the dark. A relaxed drop-shoulder fit for those who answer to no one. Wear it and let the multiverse do the talking.</p>
+                      </div>
+                      <div>
+                        <div className="size-row" data-size-group="doom-tee">
+                          <button className="size-btn">S</button>
+                          <button className="size-btn selected">M</button>
+                          <button className="size-btn">L</button>
+                          <button className="size-btn">XL</button>
+                          <button className="size-btn">XXL</button>
+                          <button className="size-btn">XXXL</button>
+                        </div>
+                        <div className="cta-stack">
+                          <button className="btn-add-cart" data-add-spotlight="doom-tee">Add to cart</button>
+                          <button className="btn-add-wish" data-wish="doom-tee">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                              <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                            </svg>
+                            <span>Add to wishlist</span>
+                          </button>
+                        </div>
+                      </div>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -666,8 +726,26 @@ export default function Storefront() {
                 </div>
               </div>
             </div>
-            <div className="lookbook-panel locked" aria-disabled="true" aria-label="Drop 5 — coming soon">
-              <img data-img="cs" src="/images/coming-soon.jpg" alt="Drop 5 coming soon" draggable="false" />
+            {/* DROP 5: Doctor Doom showcase panel */}
+            <div className="lookbook-panel">
+              <img src="/images/doom-tee-side.jpg" alt="Doctor Doom Oversized Tee lookbook" />
+              <div className="lookbook-label">
+                <strong>Doctor Doom Oversized Tee</strong>
+              </div>
+              <button className="hotspot-btn" style={{ left: '50%', top: '66%' }} data-hotspot="pop-dm" aria-label="Shop Doctor Doom Oversized Tee">+</button>
+              <div className="hotspot-popover" id="pop-dm">
+                <div className="pop-head">
+                  <img src="/images/doom-tee-front.jpg" alt="" className="pop-thumb" />
+                  <div>
+                    <div className="pop-title">Doctor Doom Oversized Tee</div>
+                    <div className="pop-price">₹ 799 · Oversized Tee</div>
+                  </div>
+                </div>
+                <div className="pop-actions">
+                  <button className="pop-btn" data-quick-add="doom-tee">Add to Bag</button>
+                  <button className="pop-close" data-close-pop="">Close</button>
+                </div>
+              </div>
             </div>
           </div>
         </section>
